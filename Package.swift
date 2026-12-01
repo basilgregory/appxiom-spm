@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppxiomCore",
-            url: "https://appxiom-objc.s3.us-west-1.amazonaws.com/production/appxiom-core/2.1.0/AppxiomCore.xcframework.zip",
-            checksum: "9c4065c0c5572d078a41258df30ec1acaa4b4faf3ab8b9f6bbbcac93e6a395c6"
+            url: "https://appxiom-objc.s3.us-west-1.amazonaws.com/production/appxiom-core/2.1.1/AppxiomCore.xcframework.zip",
+            checksum: "0809a3b39ce2b2664767abf853d0190a0c978f7a2228e38775bad9941d6f9e94"
         )
     ]
 )
